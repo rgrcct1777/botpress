@@ -577,8 +577,8 @@ importers:
         specifier: ^9.0.2
         version: 9.0.2
       lodash:
-        specifier: ^4.17.21
-        version: 4.17.21
+        specifier: ^4.18.1
+        version: 4.18.1
     devDependencies:
       '@botpress/cli':
         specifier: workspace:*
@@ -695,7 +695,7 @@ importers:
         version: link:../../packages/sdk
       openai:
         specifier: ^5.12.1
-        version: 5.12.1(ws@8.19.0)(zod@3.25.76)
+        version: 5.12.1(ws@8.20.0)(zod@3.25.76)
     devDependencies:
       '@botpress/cli':
         specifier: workspace:*
@@ -744,8 +744,8 @@ importers:
         specifier: ^9.0.2
         version: 9.0.2
       lodash:
-        specifier: ^4.17.21
-        version: 4.17.21
+        specifier: ^4.18.1
+        version: 4.18.1
       qs:
         specifier: ^6.11.0
         version: 6.11.0
@@ -945,7 +945,7 @@ importers:
         version: link:../../packages/sdk
       openai:
         specifier: ^5.12.1
-        version: 5.12.1(ws@8.19.0)(zod@3.25.76)
+        version: 5.12.1(ws@8.20.0)(zod@3.25.76)
     devDependencies:
       '@botpress/cli':
         specifier: workspace:*
@@ -1192,7 +1192,7 @@ importers:
         version: link:../../packages/sdk
       openai:
         specifier: ^5.12.1
-        version: 5.12.1(ws@8.19.0)(zod@3.25.76)
+        version: 5.12.1(ws@8.20.0)(zod@3.25.76)
     devDependencies:
       '@botpress/cli':
         specifier: workspace:*
@@ -1605,7 +1605,7 @@ importers:
         version: link:../../packages/sdk
       openai:
         specifier: ^6.9.0
-        version: 6.9.0(ws@8.19.0)(zod@3.25.76)
+        version: 6.9.0(ws@8.20.0)(zod@3.25.76)
     devDependencies:
       '@botpress/cli':
         specifier: workspace:*
@@ -1871,8 +1871,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/sdk-addons
       lodash:
-        specifier: ^4.17.21
-        version: 4.17.21
+        specifier: ^4.18.1
+        version: 4.18.1
       markdown-it:
         specifier: ^14.1.0
         version: 14.1.0
@@ -2203,8 +2203,8 @@ importers:
         specifier: ^4.5.0
         version: 4.5.0(axios@1.4.0)
       lodash:
-        specifier: ^4.17.21
-        version: 4.17.21
+        specifier: ^4.18.1
+        version: 4.18.1
       preact:
         specifier: ^10.26.6
         version: 10.26.6
@@ -2417,8 +2417,8 @@ importers:
         specifier: 1.0.0
         version: 1.0.0(openapi-types@12.1.3)
       lodash:
-        specifier: ^4.17.21
-        version: 4.17.21
+        specifier: ^4.18.1
+        version: 4.18.1
       zod:
         specifier: ^3.20.6
         version: 3.22.4
@@ -2506,8 +2506,8 @@ importers:
         specifier: ^0.3.0
         version: 0.3.0(esbuild@0.25.10)
       lodash:
-        specifier: ^4.17.21
-        version: 4.17.21
+        specifier: ^4.18.1
+        version: 4.18.1
       uuid:
         specifier: ^9.0.0
         version: 9.0.0
@@ -2584,8 +2584,8 @@ importers:
         specifier: 5.1.0
         version: 5.1.0
       lodash:
-        specifier: ^4.17.21
-        version: 4.17.21
+        specifier: ^4.18.1
+        version: 4.18.1
       prettier:
         specifier: ^3.4.2
         version: 3.4.2
@@ -2744,8 +2744,8 @@ importers:
         specifier: ^0.25.10
         version: 0.25.10
       lodash:
-        specifier: ^4.17.21
-        version: 4.17.21
+        specifier: ^4.18.1
+        version: 4.18.1
       tsup:
         specifier: ^8.0.2
         version: 8.0.2(@microsoft/api-extractor@7.49.0(@types/node@22.16.4))(postcss@8.4.47)(ts-node@10.9.2(@types/node@22.16.4)(typescript@5.9.3))(typescript@5.9.3)
@@ -2812,7 +2812,7 @@ importers:
         version: 15.0.1
       openai:
         specifier: ^6.9.0
-        version: 6.9.0(ws@8.19.0)(zod@3.25.76)
+        version: 6.9.0(ws@8.20.0)(zod@3.25.76)
       posthog-node:
         specifier: 5.14.1
         version: 5.14.1
@@ -3101,8 +3101,8 @@ importers:
         specifier: ^9.3.4
         version: 9.3.5
       lodash:
-        specifier: ^4.17.21
-        version: 4.17.21
+        specifier: ^4.18.1
+        version: 4.18.1
       msw:
         specifier: ^2.12.0
         version: 2.12.0(@types/node@22.16.4)(typescript@5.9.3)
@@ -3342,8 +3342,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/sdk
       lodash:
-        specifier: ^4.17.21
-        version: 4.17.21
+        specifier: ^4.18.1
+        version: 4.18.1
     devDependencies:
       '@botpress/cli':
         specifier: workspace:*
@@ -4198,6 +4198,7 @@ packages:
 
   '@doist/todoist-api-typescript@3.0.3':
     resolution: {integrity: sha512-rDYE6X/xSF+b+fvRYoVyBa7EaUOSIKhTrn7/XxV3Fm2rQrK61SoImor5pyWZlMiABH44WMf+FBIh+IjGAGaX3Q==}
+    deprecated: Package renamed to @doist/todoist-sdk. Please update your dependency.
     peerDependencies:
       type-fest: ^4.12.0
 
@@ -9780,6 +9781,12 @@ packages:
   lodash@4.17.21:
     resolution: {integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==}
 
+  lodash@4.17.23:
+    resolution: {integrity: sha512-LgVTMpQtIopCi79SJeDiP0TfWi5CNEc/L/aRdTh3yIvmZXTnheWpKjSZhnvMl8iXbC1tFg9gdHHDMLoV7CnG+w==}
+
+  lodash@4.18.1:
+    resolution: {integrity: sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==}
+
   log-update@6.1.0:
     resolution: {integrity: sha512-9ie8ItPR6tjY5uYJh8K/Zrv/RMZ5VOlOWvtZdEHYSTFKZfIBPQa9tOAEeAWhd+AnIneLJ22w5fjOYtoutpWq5w==}
     engines: {node: '>=18'}
@@ -12514,6 +12521,18 @@ packages:
       utf-8-validate:
         optional: true
 
+  ws@8.20.0:
+    resolution: {integrity: sha512-sAt8BhgNbzCtgGbt2OxmpuryO63ZoDk/sqaB/znQm94T4fCEsy/yV+7CdC1kJhOU9lboAEU7R3kquuycDoibVA==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
   wsl-utils@0.1.0:
     resolution: {integrity: sha512-h3Fbisa2nKGPxCpm89Hk33lBLsnaGBvctQopaBSOW/uIs6FTe1ATyAnKFJrzVs9vpGdsTe73WF3V4lIsk4Gacw==}
     engines: {node: '>=18'}
@@ -14183,7 +14202,7 @@ snapshots:
       handlebars: 4.7.8
       jsonpath-plus: 10.3.0
       latest-version: 5.1.0
-      lodash: 4.17.21
+      lodash: 4.18.1
       prettier: 3.8.1
       prompts: 2.4.2
       semver: 7.7.2
@@ -14300,7 +14319,7 @@ snapshots:
     dependencies:
       '@apidevtools/json-schema-ref-parser': 11.9.3
       '@types/json-schema': 7.0.15
-      lodash: 4.17.21
+      lodash: 4.18.1
       node-fetch: 3.3.2
 
   '@bpinternal/log4bot@0.0.23':
@@ -14312,7 +14331,7 @@ snapshots:
 
   '@bpinternal/log4bot@0.0.4':
     dependencies:
-      lodash: 4.17.21
+      lodash: 4.18.1
       moment: 2.29.4
       regex-parser: 2.2.11
 
@@ -14326,7 +14345,7 @@ snapshots:
       execa: 8.0.1
       json-schema-to-typescript: 13.1.2
       json-schema-to-zod: 1.1.1
-      lodash: 4.17.21
+      lodash: 4.18.1
       openapi-typescript: 6.7.6
       openapi3-ts: 2.0.2
       radash: 12.1.0
@@ -14391,7 +14410,7 @@ snapshots:
       '@types/yargs': 17.0.33
       decamelize: 5.0.1
       json-schema: 0.4.0
-      lodash: 4.17.21
+      lodash: 4.18.1
       yargs: 17.7.2
       yn: 4.0.0
 
@@ -14400,7 +14419,7 @@ snapshots:
       '@types/yargs': 17.0.33
       decamelize: 5.0.1
       json-schema: 0.4.0
-      lodash: 4.17.21
+      lodash: 4.18.1
       yargs: 17.7.2
       yn: 4.0.0
 
@@ -14409,7 +14428,7 @@ snapshots:
       '@types/yargs': 17.0.33
       decamelize: 5.0.1
       json-schema: 0.4.0
-      lodash: 4.17.21
+      lodash: 4.18.1
       yargs: 17.7.2
       yn: 4.0.0
 
@@ -14418,7 +14437,7 @@ snapshots:
       '@types/yargs': 17.0.24
       decamelize: 5.0.1
       json-schema: 0.4.0
-      lodash: 4.17.21
+      lodash: 4.18.1
       yargs: 17.7.2
       yn: 4.0.0
 
@@ -15216,7 +15235,7 @@ snapshots:
       '@rushstack/rig-package': 0.5.3
       '@rushstack/terminal': 0.14.4(@types/node@22.16.4)
       '@rushstack/ts-command-line': 4.23.2(@types/node@22.16.4)
-      lodash: 4.17.21
+      lodash: 4.17.23
       minimatch: 3.0.8
       resolve: 1.22.8
       semver: 7.5.4
@@ -16629,7 +16648,7 @@ snapshots:
       dependency-graph: 0.11.0
       fast-memoize: 2.5.2
       immer: 9.0.21
-      lodash: 4.17.21
+      lodash: 4.18.1
       tslib: 2.6.2
       urijs: 1.19.11
 
@@ -16639,7 +16658,7 @@ snapshots:
       '@stoplight/path': 1.3.2
       '@stoplight/types': 13.6.0
       jsonc-parser: 2.2.1
-      lodash: 4.17.21
+      lodash: 4.18.1
       safe-stable-stringify: 1.1.1
 
   '@stoplight/ordered-object-literal@1.0.5': {}
@@ -16662,7 +16681,7 @@ snapshots:
       ajv-formats: 2.1.1(ajv@8.17.1)
       es-aggregate-error: 1.0.13
       jsonpath-plus: 7.1.0
-      lodash: 4.17.21
+      lodash: 4.17.23
       lodash.topath: 4.5.2
       minimatch: 3.1.2
       nimma: 0.2.2
@@ -16692,7 +16711,7 @@ snapshots:
       ajv-draft-04: 1.0.0(ajv@8.17.1)
       ajv-errors: 3.0.0(ajv@8.17.1)
       ajv-formats: 2.1.1(ajv@8.17.1)
-      lodash: 4.17.21
+      lodash: 4.17.23
       tslib: 2.6.2
     transitivePeerDependencies:
       - encoding
@@ -16720,7 +16739,7 @@ snapshots:
       '@stoplight/path': 1.3.2
       '@stoplight/types': 12.5.0
       abort-controller: 3.0.0
-      lodash: 4.17.21
+      lodash: 4.18.1
       node-fetch: 2.7.0
       tslib: 2.6.2
     transitivePeerDependencies:
@@ -17820,7 +17839,7 @@ snapshots:
 
   benchmark@2.1.4:
     dependencies:
-      lodash: 4.17.21
+      lodash: 4.18.1
       platform: 1.3.6
 
   big-integer@1.6.52: {}
@@ -19920,7 +19939,7 @@ snapshots:
 
   graphlib@2.1.8:
     dependencies:
-      lodash: 4.17.21
+      lodash: 4.18.1
 
   graphql@15.8.0: {}
 
@@ -20204,7 +20223,7 @@ snapshots:
     dependencies:
       axios: 0.24.0
       htmlencode: 0.0.4
-      lodash: 4.17.21
+      lodash: 4.18.1
     transitivePeerDependencies:
       - debug
 
@@ -20866,7 +20885,7 @@ snapshots:
       whatwg-encoding: 3.1.1
       whatwg-mimetype: 4.0.0
       whatwg-url: 14.2.0
-      ws: 8.19.0
+      ws: 8.20.0
       xml-name-validator: 5.0.0
     transitivePeerDependencies:
       - bufferutil
@@ -20895,7 +20914,7 @@ snapshots:
       commander: 4.1.1
       graphlib: 2.1.8
       js-yaml: 3.14.1
-      lodash: 4.17.21
+      lodash: 4.18.1
       native-promise-only: 0.8.1
       path-loader: 1.0.12
       slash: 3.0.0
@@ -20914,7 +20933,7 @@ snapshots:
       glob: 7.2.3
       glob-promise: 4.2.2(glob@7.2.3)
       is-glob: 4.0.3
-      lodash: 4.17.21
+      lodash: 4.18.1
       minimist: 1.2.8
       mkdirp: 1.0.4
       mz: 2.7.0
@@ -21169,6 +21188,10 @@ snapshots:
   lodash.topath@4.5.2: {}
 
   lodash@4.17.21: {}
+
+  lodash@4.17.23: {}
+
+  lodash@4.18.1: {}
 
   log-update@6.1.0:
     dependencies:
@@ -21501,7 +21524,7 @@ snapshots:
       axios: 0.21.4(debug@4.4.3)
       camel-case: 4.1.2
       debug: 4.4.3
-      lodash: 4.17.21
+      lodash: 4.18.1
       map-obj: 4.3.0
       pascal-case: 3.1.2
       snake-case: 3.0.4
@@ -21518,7 +21541,7 @@ snapshots:
       axios: 0.21.4(debug@4.4.3)
       axios-error: 1.0.4
       form-data: 3.0.1
-      lodash: 4.17.21
+      lodash: 4.18.1
       messaging-api-common: 1.0.4
       ts-invariant: 0.4.4
       warning: 4.0.3
@@ -22114,14 +22137,14 @@ snapshots:
       is-inside-container: 1.0.0
       wsl-utils: 0.1.0
 
-  openai@5.12.1(ws@8.19.0)(zod@3.25.76):
+  openai@5.12.1(ws@8.20.0)(zod@3.25.76):
     optionalDependencies:
-      ws: 8.19.0
+      ws: 8.20.0
       zod: 3.25.76
 
-  openai@6.9.0(ws@8.19.0)(zod@3.25.76):
+  openai@6.9.0(ws@8.20.0)(zod@3.25.76):
     optionalDependencies:
-      ws: 8.19.0
+      ws: 8.20.0
       zod: 3.25.76
 
   openapi-types@12.1.3: {}
@@ -24357,6 +24380,9 @@ snapshots:
   ws@8.18.2: {}
 
   ws@8.19.0: {}
+
+  ws@8.20.0:
+    optional: true
 
   wsl-utils@0.1.0:
     dependencies:
