@@ -32,7 +32,7 @@
   },
   "devDependencies": {
     "@types/qs": "^6.9.7",
-    "esbuild": "^0.25.10",
+    "esbuild": "^0.28.1",
     "lodash": "^4.17.21",
     "tsup": "^8.0.2"
   },
